@@ -1,21 +1,9 @@
 {
   "version": 1,
-  "last_completed_anchor": "2026-11-30",
-  "last_success_at": "2026-11-30T20:35:05+08:00",
-  "last_review_mode": "daily_3d",
+  "last_completed_anchor": "2026-12-01",
+  "last_success_at": "2026-12-02T04:05:08+08:00",
+  "last_review_mode": "monthly_previous_month",
   "source_failures": [
-    {
-      "id": "google-news-cn-brands",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "id": "google-news-commerce-stack",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "id": "google-news-brand-watchlist",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
     {
       "id": "gdelt-china-brands",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
