@@ -1,14 +1,14 @@
 {
   "version": 1,
   "meta": {
-    "generated_at": "2026-12-12T02:49:22+08:00",
-    "window_start": "2026-12-09",
-    "window_end": "2026-12-11",
+    "generated_at": "2026-12-13T01:31:05+08:00",
+    "window_start": "2026-12-10",
+    "window_end": "2026-12-12",
     "review_mode": "daily_3d",
-    "next_run_at": "2026-12-12T11:00:00+08:00",
+    "next_run_at": "2026-12-13T11:00:00+08:00",
     "source_health": {
-      "healthy": 5,
-      "delayed": 1,
+      "healthy": 3,
+      "delayed": 3,
       "total": 6
     }
   },
