@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "last_completed_anchor": "2026-12-12",
-  "last_success_at": "2026-12-13T01:31:05+08:00",
-  "last_review_mode": "daily_3d",
-  "source_failures": [
-    {
-      "id": "google-news-cn-brands",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "id": "google-news-commerce-stack",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "id": "google-news-brand-watchlist",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    }
-  ]
+  "last_completed_anchor": "2026-12-13",
+  "last_success_at": "2026-12-14T00:47:47+08:00",
+  "last_review_mode": "weekly_month_to_date",
+  "source_failures": []
 }
