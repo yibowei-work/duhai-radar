@@ -1,18 +1,150 @@
 {
   "version": 1,
   "meta": {
-    "generated_at": "2026-12-19T16:46:04+08:00",
-    "window_start": "2026-12-17",
-    "window_end": "2026-12-19",
-    "review_mode": "daily_3d",
-    "next_run_at": "2026-12-20T11:00:00+08:00",
+    "generated_at": "2026-12-20T16:49:48+08:00",
+    "window_start": "2026-12-01",
+    "window_end": "2026-12-20",
+    "review_mode": "weekly_month_to_date",
+    "next_run_at": "2026-12-21T11:00:00+08:00",
     "source_health": {
-      "healthy": 5,
-      "delayed": 1,
+      "healthy": 6,
+      "delayed": 0,
       "total": 6
     }
   },
   "items": [
+    {
+      "id": "intel-bdd56c40d15a4213e2",
+      "title": "近期融资项目一览 - 新浪网",
+      "summary": "近期融资项目一览 新浪网",
+      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
+      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
+      "published_at": "2026-12-20T06:37:00+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "渠道与电商",
+      "signal_type": "platform_rule",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 7.1,
+      "confidence": 70,
+      "source": "新浪网",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZTTVBME5HT2FkYk9zNTFEQ293Z3lhVUlIWEVXRzJDZEZ1bXl1U1VJUzh2akVmWlJ5RFpsZjhHTXhaM1hVOHBmcHRSeTllaFdNbUYyZXprY3FiRURTaGpWQURydWtRZWFoRUVpNjV1TXREX191X1ZSZkEwdkhwNGs?oc=5",
+      "tags": [
+        "渠道与电商"
+      ]
+    },
+    {
+      "id": "intel-d0ab0fff637f43e15c",
+      "title": "“境外直发”变“境内转圈”，如何辨别真“海外直邮”？ - 四川在线",
+      "summary": "“境外直发”变“境内转圈”，如何辨别真“海外直邮”？ 四川在线",
+      "pm_takeaway": "把扩张拆成获客、复购与本地经营三个阶段，不只看门店或商品交易总额。",
+      "action": "记录进入节奏、渠道结构与本地团队配置，建立市场进入对照表。",
+      "published_at": "2026-12-20T03:15:17+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "品牌与扩张",
+      "signal_type": "market_entry",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 7.1,
+      "confidence": 70,
+      "source": "四川在线",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Jekwya3VaR2FTZ1BMRUNLR2dBc21vblNxUzdReHJMeklkb1FjdjhqeGJYMm9WeUs4SVk4VEtFYjQ2ZDdhTUdDeEJBam11eVhvSlFDbWszTWZiUHBpRHVtSQ?oc=5",
+      "tags": [
+        "品牌与扩张"
+      ]
+    },
+    {
+      "id": "intel-816c971641a83edffd",
+      "title": "China Haul开箱背后，中国品牌的机会在哪？ - 36氪出海",
+      "summary": "China Haul开箱背后，中国品牌的机会在哪？ 36氪出海",
+      "pm_takeaway": "把扩张拆成获客、复购与本地经营三个阶段，不只看门店或商品交易总额。",
+      "action": "记录进入节奏、渠道结构与本地团队配置，建立市场进入对照表。",
+      "published_at": "2026-12-20T02:13:55+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "品牌与扩张",
+      "signal_type": "market_entry",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 7.1,
+      "confidence": 70,
+      "source": "36氪出海",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwRUZ2SjNQbjdEVGxVT2l4bjhSM0owNmpmcVJVcXN3X1l3MTd2TnVOYzlnNDlPbXd0XzV5OHpQTHg3VTJELVE?oc=5",
+      "tags": [
+        "品牌与扩张"
+      ]
+    },
+    {
+      "id": "intel-7729d5b59588cf5f90",
+      "title": "“境外直邮”实为青岛发货 记者调查：跨国物流轨迹是如何造假的？ - 央广网",
+      "summary": "“境外直邮”实为青岛发货 记者调查：跨国物流轨迹是如何造假的？ 央广网",
+      "pm_takeaway": "只有进入商品页承诺、订单轨迹和异常补偿，物流才成为用户体验。",
+      "action": "对比三个市场的预计送达、轨迹完整度、退货入口与补偿规则。",
+      "published_at": "2026-12-20T02:11:28+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "物流与履约",
+      "signal_type": "logistics_route",
+      "impact": "risk",
+      "stage": "reported",
+      "score": 7.3,
+      "confidence": 70,
+      "source": "央广网",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNX1JhbzlRVG91Z1FuNGQyXzVIZFIxaGt4eThBSjE3c2p0blRuUmsyNXlIRGZ1N3ZsV2cwTGlhS3pUSjl3dHFYNll5NkVoZXNQWFNENjRrUHg2d2JJSkY1N0dZRTBqQlJI?oc=5",
+      "tags": [
+        "物流与履约"
+      ]
+    },
+    {
+      "id": "intel-b25ae6743791017fed",
+      "title": "东莞跨境电商综试区首次获评全国第一档——“成效明显”！ - Sohu",
+      "summary": "东莞跨境电商综试区首次获评全国第一档——“成效明显”！ Sohu",
+      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
+      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
+      "published_at": "2026-12-19T13:48:33+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "渠道与电商",
+      "signal_type": "platform_rule",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 7.1,
+      "confidence": 70,
+      "source": "Sohu",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZjJwejNrVlpGbkVXX3FkZ2ZfbjdLSG0ySjJOaU00YXpsalNTXzd3d1VCRW5XUVlpWEJPb2ZCNlJzT2UyOUJoTGtCS3NDZHpCOFpWMUpmQkZhSGlHQzJHN1h4UU5zbWhQVGZxOHlIcHZSVEFHdVRDaU1RaXFpNEJvaU8tdEVOREVHUTFrRA?oc=5",
+      "tags": [
+        "渠道与电商"
+      ]
+    },
+    {
+      "id": "intel-bb2ed223d992f8843c",
+      "title": "跨境财税新时代，出海服务龙财协｜以会长单位之名，共赴龙岗财税协会三周年 - 凤凰网财经",
+      "summary": "跨境财税新时代，出海服务龙财协｜以会长单位之名，共赴龙岗财税协会三周年 凤凰网财经",
+      "pm_takeaway": "把扩张拆成获客、复购与本地经营三个阶段，不只看门店或商品交易总额。",
+      "action": "记录进入节奏、渠道结构与本地团队配置，建立市场进入对照表。",
+      "published_at": "2026-12-19T08:12:44+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "品牌与扩张",
+      "signal_type": "market_entry",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 7.1,
+      "confidence": 70,
+      "source": "凤凰网财经",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vbGl1aUtSV2ZsZjVfeGdmOUhxOEJtU01NMmdPV3VhZW9MZHYzUUpqYlFUQmcycG5rcEIzUHBnekdrN3VHMm4zVmRVOXBlajNK?oc=5",
+      "tags": [
+        "品牌与扩张"
+      ]
+    },
     {
       "id": "intel-6873d83237beb1034f",
       "title": "部分充电宝海外降价超15%！跨境卖家：季节性促销为主，新国标影响尚未显现 - 新浪网",
@@ -124,6 +256,28 @@
       ]
     },
     {
+      "id": "intel-c5f682c41eae26925a",
+      "title": "俄罗斯电商巨头相中河南，豫品出海打开俄区新蓝海 - Sohu",
+      "summary": "俄罗斯电商巨头相中河南，豫品出海打开俄区新蓝海 Sohu",
+      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
+      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
+      "published_at": "2026-12-19T02:58:47+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "渠道与电商",
+      "signal_type": "platform_rule",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 7.1,
+      "confidence": 70,
+      "source": "Sohu",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPalJPV0hBS3JRc2pOUW5tUW9iMFNaUG5iSENKRFJvLWtSMjEwbDVvLWF1YUZNdmpNMEZmVi00ZExxMkxzRkFIWXBsbUwwcDNQdWd3dGVUQ05ScWxoaGZ6M2tBcDdDQmhPNzRhMkFzamlmb3V6STJmbUdsdkxjUG1pRDJoM0JUdTNCbkhYRg?oc=5",
+      "tags": [
+        "渠道与电商"
+      ]
+    },
+    {
       "id": "intel-bc606019bcb32e5ef7",
       "title": "四次蝉联！宁波跨境电商综试区再居全国考评第一档 - 浙江新闻",
       "summary": "四次蝉联！宁波跨境电商综试区再居全国考评第一档 浙江新闻",
@@ -187,6 +341,28 @@
       "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTGF6S3pSSnRveElZb3BuczVNTkZvMFgxSDFnbmREcmdxLXVkQXJza09yNU5IckpvRXZtXy1MWm1uMVcwbGZtQ1FIR3RuTXhJS2VEeGktOEhLZU1RWEF2TFd2R0FhUjNFTERF?oc=5",
       "tags": [
         "品牌与扩张"
+      ]
+    },
+    {
+      "id": "intel-cf2c7eb1971f3219bf",
+      "title": "广东跨境电商卖家，开始用AI找生意 - Jiemian.com",
+      "summary": "广东跨境电商卖家，开始用AI找生意 Jiemian.com",
+      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
+      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
+      "published_at": "2026-12-18T14:50:41+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "渠道与电商",
+      "signal_type": "platform_rule",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 7.1,
+      "confidence": 70,
+      "source": "Jiemian.com",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwaE9kRlRYMVp6a1NGZjV3b0hUT2hhM2w2UWt1X0ZrLVcxNVctN2lyREVtd2pkYUl5N29md3VvS0FkZ1ZtSmVXdXAyRi04bnVhLXlYVDktSDI?oc=5",
+      "tags": [
+        "渠道与电商"
       ]
     },
     {
@@ -475,28 +651,6 @@
       "source": "亿邦动力网",
       "source_tier": "C",
       "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53WG1KZm1lSmlkSnpfZVdfYjhJT3pvMTFLU0VPMkFYcmJQbkQtOEpfQl9pS05vamcxeTE0M0hkVzQ3Y0lhM0k0VGdTRldwb2Fmb1BsbEh3?oc=5",
-      "tags": [
-        "渠道与电商"
-      ]
-    },
-    {
-      "id": "intel-cf2c7eb1971f3219bf",
-      "title": "广东跨境电商卖家，开始用AI找生意 - 界面新闻",
-      "summary": "广东跨境电商卖家，开始用AI找生意 界面新闻",
-      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
-      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
-      "published_at": "2026-12-18T08:17:12+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "渠道与电商",
-      "signal_type": "platform_rule",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "界面新闻",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwaE9kRlRYMVp6a1NGZjV3b0hUT2hhM2w2UWt1X0ZrLVcxNVctN2lyREVtd2pkYUl5N29md3VvS0FkZ1ZtSmVXdXAyRi04bnVhLXlYVDktSDI?oc=5",
       "tags": [
         "渠道与电商"
       ]
@@ -1117,7 +1271,7 @@
       "signal_type": "checkout_change",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "新浪财经_金融信息服务商",
       "source_tier": "C",
@@ -1251,7 +1405,7 @@
       "signal_type": "platform_rule",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "投资厦门",
       "source_tier": "C",
@@ -1384,7 +1538,7 @@
       "signal_type": "market_entry",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "投资界",
       "source_tier": "C",
@@ -1517,7 +1671,7 @@
       "signal_type": "platform_rule",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "手机新浪网",
       "source_tier": "C",
@@ -1807,7 +1961,7 @@
       "signal_type": "platform_rule",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "新华丝路",
       "source_tier": "C",
@@ -2578,6 +2732,29 @@
       ]
     },
     {
+      "id": "intel-74db3471fcac045f0f",
+      "title": "2026中国品牌全球行在港举行 助力中国品牌走向国际 - 国务院港澳事务办公室",
+      "summary": "2026中国品牌全球行在港举行 助力中国品牌走向国际 国务院港澳事务办公室",
+      "pm_takeaway": "把扩张拆成获客、复购与本地经营三个阶段，不只看门店或商品交易总额。",
+      "action": "记录进入节奏、渠道结构与本地团队配置，建立市场进入对照表。",
+      "published_at": "2026-12-15T10:38:58+00:00",
+      "brand": "行业基础设施",
+      "market": "全球",
+      "category": "品牌与扩张",
+      "signal_type": "market_entry",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 6.7,
+      "confidence": 70,
+      "source": "国务院港澳事务办公室",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00WUk2TEZyT2ZXdjBtTEN0RUxzbWtwMWRZTlBaQjBDeS1ZbGVkbVRYQ1ZfVG51NHBIekhiYXhSWnVPelBHSzJXcXlGMFpyZkJkaGVPUGtSS1NpNFktdnBSQWtJNFdzek1lTzhGY1ZJMGxqblhyUHl0SGFB?oc=5",
+      "tags": [
+        "品牌与扩张",
+        "全球"
+      ]
+    },
+    {
       "id": "intel-2880d6e86c47150390",
       "title": "亚马逊全球开店重磅发布2027出口跨境电商增长全战略 - 雨果跨境",
       "summary": "亚马逊全球开店重磅发布2027出口跨境电商增长全战略 雨果跨境",
@@ -3220,7 +3397,7 @@
       "signal_type": "market_entry",
       "impact": "opportunity",
       "stage": "reported",
-      "score": 7.3,
+      "score": 6.9,
       "confidence": 70,
       "source": "中国财富网",
       "source_tier": "C",
@@ -3331,7 +3508,7 @@
       "signal_type": "market_entry",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "Morketing",
       "source_tier": "C",
@@ -3622,7 +3799,7 @@
       "signal_type": "market_entry",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "人民网财经",
       "source_tier": "C",
@@ -3666,7 +3843,7 @@
       "signal_type": "platform_rule",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "中国一带一路网",
       "source_tier": "C",
@@ -4401,7 +4578,7 @@
       "signal_type": "platform_rule",
       "impact": "mixed",
       "stage": "reported",
-      "score": 7.1,
+      "score": 6.7,
       "confidence": 70,
       "source": "中国邮政报",
       "source_tier": "C",
@@ -5322,6 +5499,28 @@
       ]
     },
     {
+      "id": "intel-88481ab2f61faf4477",
+      "title": "视频丨11月电商物流指数环比小幅上升，服务下沉激发农村电商发展活力 - 京报网",
+      "summary": "视频丨11月电商物流指数环比小幅上升，服务下沉激发农村电商发展活力 京报网",
+      "pm_takeaway": "只有进入商品页承诺、订单轨迹和异常补偿，物流才成为用户体验。",
+      "action": "对比三个市场的预计送达、轨迹完整度、退货入口与补偿规则。",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "brand": "行业基础设施",
+      "market": "多市场",
+      "category": "物流与履约",
+      "signal_type": "logistics_route",
+      "impact": "mixed",
+      "stage": "reported",
+      "score": 6.7,
+      "confidence": 70,
+      "source": "京报网",
+      "source_tier": "C",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PT2RQX3pJZ0NTcGtNbTFJZENaZks5QjFVc2VXWUVsakY3VDlHWkk0RGMyRzB0MUJMRldWQy0tc0Vwb2MwTTJxUlFZM3BkUzNWZ3hqSVBRU0h2aks0d2dPdmxfUzN6NUc4b3RTc3R2bkYzQQ?oc=5",
+      "tags": [
+        "物流与履约"
+      ]
+    },
+    {
       "id": "intel-5c98cffeea5380b457",
       "title": "《广州市跨境电子商务促进条例》发布，2027年1月1日起施行 - 移动支付网",
       "summary": "《广州市跨境电子商务促进条例》发布，2027年1月1日起施行 移动支付网",
@@ -5407,28 +5606,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVTY0YjNvS1doUi1CenRMUUNGMHFuTVlfWndmcjIybXNJUjI5YnpQYkJUZjRkb3dfYkpwbVUtbTJFdkRjMXRnaHF4X0t4VUZDd1ZNNDd0UkZ6VUhNYXhvNmdtMzZOZXJ2VmJQVHpfMGJKNGdGOF9Pa1daM00taEE?oc=5",
       "tags": [
         "渠道与电商"
-      ]
-    },
-    {
-      "id": "intel-88481ab2f61faf4477",
-      "title": "视频丨11月电商物流指数环比小幅上升，服务下沉激发农村电商发展活力 - 京报网",
-      "summary": "视频丨11月电商物流指数环比小幅上升，服务下沉激发农村电商发展活力 京报网",
-      "pm_takeaway": "只有进入商品页承诺、订单轨迹和异常补偿，物流才成为用户体验。",
-      "action": "对比三个市场的预计送达、轨迹完整度、退货入口与补偿规则。",
-      "published_at": "2026-12-10T04:44:00+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "物流与履约",
-      "signal_type": "logistics_route",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 6.7,
-      "confidence": 70,
-      "source": "京报网",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PT2RQX3pJZ0NTcGtNbTFJZENaZks5QjFVc2VXWUVsakY3VDlHWkk0RGMyRzB0MUJMRldWQy0tc0Vwb2MwTTJxUlFZM3BkUzNWZ3hqSVBRU0h2aks0d2dPdmxfUzN6NUc4b3RTc3R2bkYzQQ?oc=5",
-      "tags": [
-        "物流与履约"
       ]
     },
     {
@@ -6520,183 +6697,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nRENDbUxEMWNYVG9GSzd0Y1VFT29jdGtjTi1GLWk2ajM2aFd1bjJqY0R2SEsyUlVHVHFhWVM0YTF0eXdKbk1PdkJDWUZqaW9IVER5U0tB?oc=5",
       "tags": [
         "品牌与扩张"
-      ]
-    },
-    {
-      "id": "intel-d2c931317e066b8013",
-      "title": "2026跨境电商侵 权检测工具横评：USPTO、睿观、知篱、妙手、智慧芽，分别适合谁？ - 凤凰网",
-      "summary": "2026跨境电商侵 权检测工具横评：USPTO、睿观、知篱、妙手、智慧芽，分别适合谁？ 凤凰网",
-      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
-      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
-      "published_at": "2026-12-08T08:05:16+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "渠道与电商",
-      "signal_type": "platform_rule",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "凤凰网",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43MlFKbHpTR2N1bGl6V2xEbFl1QURlbjgya19wTWZvb29NNTRTMjhBLW1HZVJKNDA3N0ExOFlFSGEzOFVMaUd1cF9nYW4?oc=5",
-      "tags": [
-        "渠道与电商"
-      ]
-    },
-    {
-      "id": "intel-210dbf79b776e61aae",
-      "title": "法律服务也能“标准化”！长沙这场大赛亮出法治新解法 - 华声在线",
-      "summary": "法律服务也能“标准化”！长沙这场大赛亮出法治新解法 华声在线",
-      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
-      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
-      "published_at": "2026-12-08T07:39:02+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "渠道与电商",
-      "signal_type": "platform_rule",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "华声在线",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14VTBKSmhOb0d4MzZ4ZWRMcTZYMG14OVRvMkljZ0ZCRHFsQ2lydmhmd1RqSWdZMW00Zl94NmExTEx1d1BKZ3Q0Wk5IWmJMU1dYNTJqQzZ5dHN3VW1kb2VFZ251QQ?oc=5",
-      "tags": [
-        "渠道与电商"
-      ]
-    },
-    {
-      "id": "intel-440baef86c684fdd3e",
-      "title": "这10家平台入选双11期间生活服务电商十大典型投诉案例 - 潮新闻客户端",
-      "summary": "这10家平台入选双11期间生活服务电商十大典型投诉案例 潮新闻客户端",
-      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
-      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
-      "published_at": "2026-12-08T07:37:57+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "渠道与电商",
-      "signal_type": "platform_rule",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "潮新闻客户端",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qMFQ4NUtQRU5jOXNBclRaWnJBQVlhbXhubGhOTE41RnRKMDEwS0c3QWdNWGhmSWVNZlZmRWZhM2taZVhzVzdlTW01NEFWTl84Z3VJX2FCNWplbkJUQTYxNHJEdl8zcGJaWnR2WUFXaWVHeHM?oc=5",
-      "tags": [
-        "渠道与电商"
-      ]
-    },
-    {
-      "id": "intel-9af851fb179cb04653",
-      "title": "重磅，京东拿下英国邮局大单 - 电商派",
-      "summary": "重磅，京东拿下英国邮局大单 电商派",
-      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
-      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
-      "published_at": "2026-12-08T07:14:00+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "渠道与电商",
-      "signal_type": "platform_rule",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "电商派",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4waE1jTlVORFJWM0FNVU9fY0s3c2tjV3NNdFMtQVQwNWpCMnFORzE5THNlak9uYmpscWx1MEVoelJjYmFVVVZXTGhjSHRNVWpWdTRscVFySXlUOWt0REFpbg?oc=5",
-      "tags": [
-        "渠道与电商"
-      ]
-    },
-    {
-      "id": "intel-9be0b9e77d12149b19",
-      "title": "金融赋能“空中丝路”扩容增效，郑州航空港全国首发两款物流金融产品 - 大河财立方",
-      "summary": "金融赋能“空中丝路”扩容增效，郑州航空港全国首发两款物流金融产品 大河财立方",
-      "pm_takeaway": "只有进入商品页承诺、订单轨迹和异常补偿，物流才成为用户体验。",
-      "action": "对比三个市场的预计送达、轨迹完整度、退货入口与补偿规则。",
-      "published_at": "2026-12-08T06:30:43+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "物流与履约",
-      "signal_type": "logistics_route",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "大河财立方",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VNGFfQkdEUDBUYkVtQnNUUHhtTkFDN0h0UzBwQllqWjdyaDBSZkpJaGtqcDNYWXdlTFhtR3ZOdVZpV1JVWG0zZ3lhN3hBdFhiaEE?oc=5",
-      "tags": [
-        "物流与履约"
-      ]
-    },
-    {
-      "id": "intel-b4768b6ba477cba269",
-      "title": "横琴优化跨境电商扶持办法| 香港贸易发展局经贸研究 - HKTDC Research",
-      "summary": "横琴优化跨境电商扶持办法| 香港贸易发展局经贸研究 HKTDC Research",
-      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
-      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
-      "published_at": "2026-12-08T06:29:50+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "渠道与电商",
-      "signal_type": "platform_rule",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "HKTDC Research",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WU3BObjV0SXQ4MlQ0OGxLUXpOU1NoVWllQUx1SEsycDBTeDNSV1RaYzhLUjkxYS0zaWZ1cmtrc3NoNFgwVEtZN2pJeklrUmt3QmhIMXdqY1pERXZpaVZiVW1n?oc=5",
-      "tags": [
-        "渠道与电商"
-      ]
-    },
-    {
-      "id": "intel-65b35b7b3127edef57",
-      "title": "中企打通中国航司东南亚跨境支付 - 每日印尼",
-      "summary": "中企打通中国航司东南亚跨境支付 每日印尼",
-      "pm_takeaway": "支付创新要同时观察转化率、授权体验、拒付与跨境结算成本。",
-      "action": "画出一次跨境支付的授权、风控、清算与争议链路。",
-      "published_at": "2026-12-08T06:24:00+00:00",
-      "brand": "行业基础设施",
-      "market": "东南亚",
-      "category": "支付与金融",
-      "signal_type": "payment_method",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "每日印尼",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YbG9lS2FxaXd3bTJYZzU4Nl93VjBoSVJxSHFEZlhmamFIbHpOZC1jbkJJTFJ1ZG5faGE1a1BfWXczVDlFQ1FYdlVrV1dsWUxGUGJMZTlJZndhS2c?oc=5",
-      "tags": [
-        "支付与金融",
-        "东南亚"
-      ]
-    },
-    {
-      "id": "intel-f85a41f0cd00f7af0d",
-      "title": "泰国中小企业组团走进杭州 依托电商之都搭建中泰经贸新桥梁 - 杭州网",
-      "summary": "泰国中小企业组团走进杭州 依托电商之都搭建中泰经贸新桥梁 杭州网",
-      "pm_takeaway": "平台规则变化最终会落到流量、费用、履约门槛和商家毛利。",
-      "action": "更新平台政策日志，并重算一个代表性商品款的单位经济。",
-      "published_at": "2026-12-08T04:14:44+00:00",
-      "brand": "行业基础设施",
-      "market": "多市场",
-      "category": "渠道与电商",
-      "signal_type": "platform_rule",
-      "impact": "mixed",
-      "stage": "reported",
-      "score": 7.1,
-      "confidence": 70,
-      "source": "杭州网",
-      "source_tier": "C",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDODRXRnBnTnNHeG9FRmZ5VzVQNXBvOVFUSWtvR3h4TXVsRVZ6NjZoUjlxZHU2allZanNyT1BMYlRIaGN4bnNJekVJVDRqdFFqZF9QdGRwTlhrU1Ztc2ZmRE1YajBTTzR1b0RJRzNQS2lIVHlWd1hZSzJFZk85QQ?oc=5",
-      "tags": [
-        "渠道与电商"
       ]
     }
   ]
