@@ -1,12 +1,7 @@
 {
   "version": 1,
-  "last_completed_anchor": "2026-12-25",
-  "last_success_at": "2026-12-25T17:39:46+08:00",
+  "last_completed_anchor": "2026-12-26",
+  "last_success_at": "2026-12-26T17:12:56+08:00",
   "last_review_mode": "daily_3d",
-  "source_failures": [
-    {
-      "id": "gdelt-china-brands",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "source_failures": []
 }
