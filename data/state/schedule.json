@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_completed_anchor": "2027-01-01",
-  "last_success_at": "2027-01-01T18:26:23+08:00",
-  "last_review_mode": "monthly_previous_month",
+  "last_completed_anchor": "2027-01-02",
+  "last_success_at": "2027-01-02T17:43:08+08:00",
+  "last_review_mode": "daily_3d",
   "source_failures": []
 }
